@@ -13,7 +13,7 @@
 | Groupe (numéro ou nom) | ETU004932 |
 | Lien du dépôt Git | https://github.com/Diamondra66/examen-20261216.git |
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite |
-| Heure de début du TP | 10h30min |
+| Heure de début du TP | 9h30min |
 | Heure de fin du TP | |
 
 ### Membres du binôme
@@ -31,7 +31,7 @@ Indiquer pour chaque étape le responsable principal, l'heure de début et l'heu
 
 | Étape | Responsable (E1, E2 ou les deux) | Début | Fin | Terminée (oui, non, partielle) |
 |---|---|---|---|---|
-| 1. Conception et base de données | | | | |
+| 1. Conception et base de données | Glorisha-Diamondra | 11h | | |
 | 2. Requêtes SQL : activité et bénéfices | | | | |
 | 3. Pannes et disponibilité | | | | |
 | 4. Salaire et pourcentages modifiables | | | | |
@@ -43,8 +43,9 @@ Indiquer pour chaque étape le responsable principal, l'heure de début et l'heu
 
 | Heure | Auteur | Message du commit | Étape concernée |
 |---|---|---|---|
-| | | | |
-| | | | |
+| 9h54min | Glorisha-Diamondra | test | Resolution des problemes techeniques |
+| 11h30min | Diamondra | ToDo et journal a completer | Ajout des fichiers dans le repo, update du journal et de la ToDo |
+| 11h56min | Glorisha | Creation de la database |  |
 | | | | |
 
 ---

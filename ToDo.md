@@ -1,6 +1,6 @@
 # ToDo exam-20261216
 ## Conception de la database
-- [ ] Creer la table INTERVENTION
+- [x] Creer la table INTERVENTION
   - idIntervention
   - idTracteur
   - idChaufFeur
@@ -10,22 +10,22 @@
   - recette
   - surfaceTravailler (en hectare)
 
-- [ ] Creer la table CHAUFFEUR
+- [x] Creer la table CHAUFFEUR
   - idChauffeur
   - nom
 
-- [ ] Creer la table TRACTEURS
+- [x] Creer la table TRACTEURS
   - idTracteur
   - recetteMin
   - consommationGasoil (consommation par hectare)
 
-- [ ] Creer la table PANNE
+- [x] Creer la table PANNE
   - idPanne
   - idTracteur
   - debut
   - fin
 
-- [ ] Creer la table SALAIRE_HISTORIQUE
+- [x] Creer la table SALAIRE_HISTORIQUE
   - idSalaire
   - idChauffeur
   - idChauffeur
