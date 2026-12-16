@@ -31,7 +31,7 @@ Indiquer pour chaque étape le responsable principal, l'heure de début et l'heu
 
 | Étape | Responsable (E1, E2 ou les deux) | Début | Fin | Terminée (oui, non, partielle) |
 |---|---|---|---|---|
-| 1. Conception et base de données | Glorisha-Diamondra | 11h | | |
+| 1. Conception et base de données | Glorisha-Diamondra | 11h | 11h50min | oui |
 | 2. Requêtes SQL : activité et bénéfices | | | | |
 | 3. Pannes et disponibilité | | | | |
 | 4. Salaire et pourcentages modifiables | | | | |
@@ -45,7 +45,7 @@ Indiquer pour chaque étape le responsable principal, l'heure de début et l'heu
 |---|---|---|---|
 | 9h54min | Glorisha-Diamondra | test | Resolution des problemes techeniques |
 | 11h30min | Diamondra | ToDo et journal a completer | Ajout des fichiers dans le repo, update du journal et de la ToDo |
-| 11h56min | Glorisha | Creation de la database |  |
+| 12h05min | Glorisha | Creation de la database | Etape 1 |
 | | | | |
 
 ---
@@ -56,9 +56,11 @@ Indiquer pour chaque étape le responsable principal, l'heure de début et l'heu
 
 | Table | Rôle | Colonnes principales |
 |---|---|---|
-| | | |
-| | | |
-| | | |
+| INTERVENTION | Contient les informations sur chaque intervention | id, idChauffeur, idTracteur, date, heure, recette, gasoil |
+| CHAUFFEUR | Contient les informations du chauffeur | id, nom |
+| TRACTEURS | Contient les informations de chaque tracteur | id, recetteMin, consommation |
+| PANNE | Determner quel tracteur etait en panne a quel moment | id, idTracteur, date, heure |
+| SALAIRE_HISTORIQUE | Contient l'historique des salaires de chaque chauffeur par jour | id, idChauffeur, salaire, jour |
 
 ### 3.2 Schéma (MCD ou MLD)
 
