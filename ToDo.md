@@ -28,6 +28,6 @@
 - [ ] Creer la table SALAIRE_HISTORIQUE
   - idSalaire
   - idChauffeur
-  - idTracteur
+  - idChauffeur
   - dateJour (le jour correspondant a la somme / recette)
   - salaire
