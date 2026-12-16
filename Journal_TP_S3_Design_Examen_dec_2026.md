@@ -73,13 +73,13 @@ Coller ici le schéma (image ou texte) :
 ### 3.3 Choix de conception à justifier
 
 - Où est enregistré le couple chauffeur et tracteur pour une journée ?
-  Réponse :
+  Réponse : Dans la table INTERVENTION, car un chauffeur peut changer de tracteur par intervention par jour
 - Comment est modélisée la panne (période avec date de début et date de fin) ?
-  Réponse :
+  Réponse : 
 - Où est stocké le montant de recette minimum par tracteur ?
-  Réponse :
+  Réponse : Dans la table tracteur, pour que chaque tracteur(avec consomation differente de gasoil) puisse avoir une recette minimum differente
 - Où sont stockés les pourcentages de salaire (6 % et 20 %) ?
-  Réponse :
+  Réponse : 
 
 ### 3.4 Script de création et données de test
 
