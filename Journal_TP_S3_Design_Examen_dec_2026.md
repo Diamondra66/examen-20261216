@@ -13,7 +13,7 @@
 | Groupe (numéro ou nom) | ETU004932 |
 | Lien du dépôt Git | https://github.com/Diamondra66/examen-20261216.git |
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite |
-| Heure de début du TP | |
+| Heure de début du TP | 10h30min |
 | Heure de fin du TP | |
 
 ### Membres du binôme
